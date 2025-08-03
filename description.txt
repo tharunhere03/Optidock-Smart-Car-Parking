@@ -1,0 +1,7 @@
+ Designed and developed an IoT-based smart parking system using Arduino Uno, ESP8266, and
+ IR sensors to automate real-time vehicle detection and slot monitoring.
+ Built a cross-platform mobile app with Flutter and Blynk IoT to display live parking slot
+ availability with a color-coded grid interface for enhanced user experience.
+ Implemented automated gate control logic and cloud-based communication, reducing traffic
+ congestion and operational overhead through real-time slot status updates and intelligent access
+ control
